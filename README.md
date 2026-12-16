@@ -14,7 +14,7 @@ Use it for price tracking, review and reputation monitoring, local market resear
 
 | Endpoint | Path | Credits | What you get |
 |---|---|---|---|
-| [Viking Ocean Cruises Search API](#viking-ocean-cruises-search-api) | `/v2/vikingcruises/search` | 2 | Search Viking ocean cruise itineraries by region or from a search URL. Each itinerary includes the route, the departure range, and the starting fare in US dollars. country, office, and currency on the URL leave the US catalog unchanged. |
+| [Viking Ocean Cruises Search API](#viking-ocean-cruises-search-api) | `/v2/vikingcruises/search` | 200 | Search Viking ocean cruise itineraries by region or from a search URL. Each itinerary includes the route, the departure range, and the starting fare in US dollars. country, office, and currency on the URL leave the US catalog unchanged. |
 
 ## Table of contents
 
@@ -46,7 +46,7 @@ pip install requests        # Python
 
 Search Viking ocean cruise itineraries by region or from a search URL. Each itinerary includes the route, the departure range, and the starting fare in US dollars. country, office, and currency on the URL leave the US catalog unchanged.
 
-`GET | POST https://api.piloterr.com/v2/vikingcruises/search` · **2 credits per request** · [Full reference](https://app.piloterr.com/openapi)
+`GET | POST https://api.piloterr.com/v2/vikingcruises/search` · **200 credits per request** · [Full reference](https://app.piloterr.com/openapi)
 
 ### Request parameters
 
@@ -255,7 +255,7 @@ No. Piloterr handles rendering, proxy rotation and retries on its side. You only
 
 ### How much does a request cost?
 
-Credits per call: `/v2/vikingcruises/search` **2**. See the [Piloterr website](https://www.piloterr.com) for plans.
+Credits per call: `/v2/vikingcruises/search` **200**. See the [Piloterr website](https://www.piloterr.com) for plans.
 
 ### What data does the Viking Cruises API return?
 
