@@ -8,13 +8,13 @@
 
 The **Piloterr Viking Cruises Scraper API** lets you extract public data from Viking Cruises as **clean, structured JSON** — no proxies, headless browsers or HTML parsing to maintain. Endpoints available in production:
 
-- **Viking Ocean Cruises Search API** — Search Viking ocean cruise itineraries by region or from a search URL.
+- **Viking Ocean Cruises Search API** — Viking ocean cruises search API: search itineraries by region or search URL, with route, departure range and starting fare in US dollars from the US catalog.
 
 Use it for price tracking, review and reputation monitoring, local market research or logistics tracking.
 
 | Endpoint | Path | Credits | What you get |
 |---|---|---|---|
-| [Viking Ocean Cruises Search API](#viking-ocean-cruises-search-api) | `/v2/vikingcruises/search` | 200 | Search Viking ocean cruise itineraries by region or from a search URL. Each itinerary includes the route, the departure range, and the starting fare in US dollars. country, office, and currency on the URL leave the US catalog unchanged. |
+| [Viking Ocean Cruises Search API](#viking-ocean-cruises-search-api) | `/v2/vikingcruises/search` | 200 | Viking ocean cruises search API |
 
 ## Table of contents
 
@@ -44,7 +44,7 @@ pip install requests        # Python
 
 ## Viking Ocean Cruises Search API
 
-Search Viking ocean cruise itineraries by region or from a search URL. Each itinerary includes the route, the departure range, and the starting fare in US dollars. country, office, and currency on the URL leave the US catalog unchanged.
+Viking ocean cruises search API: search itineraries by region or search URL, with route, departure range and starting fare in US dollars from the US catalog.
 
 `GET | POST https://api.piloterr.com/v2/vikingcruises/search` · **200 credits per request** · [Full reference](https://app.piloterr.com/openapi)
 
@@ -242,6 +242,7 @@ Ready-to-run examples live in the [`examples/`](examples) folder. Each one reads
 - **Pay per request** — transparent credit cost per endpoint, failed requests are retried for you.
 - **One API key, hundreds of sources** — Viking Cruises plus many other e-commerce, search and company data endpoints in the [Piloterr library](https://www.piloterr.com/library).
 - **Any language** — plain HTTPS + JSON, with examples for Python, TypeScript, cURL, PHP, C#, Go, Java, Ruby and Node.js.
+- **Run it over a list** — [Piloterr Dataflow](https://github.com/piloterr/dataflow) calls this API for every row of a CSV or a list, once or on a schedule, and returns the results as a file, an alert or a webhook.
 
 ## FAQ
 
